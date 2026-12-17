@@ -34,14 +34,14 @@ Alongside technology, I also have experience in **Digital Marketing**. It gives 
 
 - Strengthening my foundations in **C**, memory management, and data structures.
 - Exploring sorting strategies and algorithmic trade-offs.
-- Building projects with a focus on readable code and practical problem-solving.
+- Building projects with a focus on readable code and practical problem-solving, including small Python tools such as LinkForge.
 - Improving my Linux, Git, and debugging workflow.
 
 ## Tech toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,bash,linux,git,github,vscode&perline=6" alt="C, Bash, Linux, Git, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github,vscode&perline=7" alt="C, Python, Bash, Linux, Git, GitHub and VS Code" />
 
 </div>
 
@@ -63,7 +63,7 @@ Alongside technology, I also have experience in **Digital Marketing**. It gives 
         <li>Selection, chunk-based, and radix strategies</li>
         <li>Operation-count benchmarking</li>
       </ul>
-      <p><code>C</code> <code>Algorithms</code> <code>Makefile</code></p>
+      <p><code>C</code> <code>Algorithms</code> <code>Makefile</code> <code>Checker included</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/omel-kih/1337-Pool-Piscine">1337-Pool-Piscine</a></h3>
@@ -81,8 +81,8 @@ Alongside technology, I also have experience in **Digital Marketing**. It gives 
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/omel-kih/LinkForge">LinkForge</a></h3>
-      <p>A website-intelligence project focused on collecting URL insights such as metadata, Open Graph information, screenshots, technology details, and SEO-related data.</p>
-      <p><code>Web</code> <code>Metadata</code> <code>SEO</code></p>
+      <p>A zero-dependency Python CLI and library that turns any URL into a report: metadata, Open Graph, structured data, technology fingerprints, and a 9-check SEO audit with a 0-100 score. Includes tests and CI.</p>
+      <p><code>Python</code> <code>CLI</code> <code>SEO</code> <code>Web</code></p>
     </td>
   </tr>
 </table>
